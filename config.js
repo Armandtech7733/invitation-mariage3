@@ -1,8 +1,8 @@
 /* ====== TOUS VOS TEXTES SONT ICI — modifiez uniquement ce fichier ====== */
 const SITE = {
   prenom1: "Armel", prenom2: "Amanda", initiales: "A&A", hashtag: "#ArmelEtAmanda",
-  dateISO: "2026-12-15T10:00:00Z",          // jour J et heure de début (heure de Ouagadougou = UTC)
-  dateTexte: "Mardi 15 décembre 2026",
+  dateISO: "2027-01-30T10:00:00Z",          // jour J et heure de début (heure de Ouagadougou = UTC)
+  dateTexte: "Samedi 30 janvier 2027",
   accueil: "Nous avons la joie de vous convier à célébrer notre mariage. Votre présence rendra ce jour inoubliable.",
   histoireTitre: "Notre histoire",
   histoire: [
@@ -29,8 +29,8 @@ const SITE = {
   couleurs: [ {nom:"Crème",hex:"#F3E7D3"}, {nom:"Terracotta",hex:"#B65A3C"}, {nom:"Brun profond",hex:"#3A2318"} ],
   rsvpTitre: "Confirmer ma présence",
   rsvpTexte: "Merci de nous répondre avant le",
-  rsvpDate: "14 décembre 2026",
+  rsvpDate: "20 janvier 2027",
   whatsapp: "22677336392",   // VOTRE numéro WhatsApp : 226 + les 8 chiffres, sans + ni espaces (ex : 22670123456)
-  whatsappMessage: "Bonjour Armel et Amanda, je réponds à votre invitation (mariage du 15 décembre 2026).\nNom et prénom : \nPrésence : oui / non\nNombre de personnes : ",
+  whatsappMessage: "Bonjour Armel et Amanda, je réponds à votre invitation (mariage du 30 janvier 2027).\nNom et prénom : \nPrésence : oui / non\nNombre de personnes : ",
   merci: "Merci de faire partie de notre histoire"
 };
